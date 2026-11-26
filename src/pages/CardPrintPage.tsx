@@ -5,9 +5,9 @@ import { Link } from 'react-router-dom'
 import { getDisplayName, GIFT_CONFIG } from '../config'
 
 const HEADLINE_PRESETS = [
+  'Tienes algo esperando, pero hoy toca jaleo',
   'Tienes algo esperando (pero hoy toca celebrar)',
   'Tienes un paquete retenido (pero hoy toca liarla)',
-  'Tienes un ??? esperando (pero hoy toca celebrar)',
   'Tienes un servidor esperando (pero hoy toca salir)',
 ]
 
@@ -30,7 +30,6 @@ export function CardPrintPage() {
   }, [recipientName])
 
   const cleanUrl = targetUrl.trim() || defaultOrigin
-  const displayUrl = cleanUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')
   const isDark = cardTheme === 'dark'
 
   const handlePrint = () => {
@@ -307,13 +306,13 @@ export function CardPrintPage() {
                 >
                   Escanea para desbloquear tu regalo.
                   <br />
-                  Entrega física: mañana.
+                  Entrega física: a partir de mañana.
                 </p>
               </div>
 
-              <div className="flex items-center gap-1.5 font-mono text-[6.2pt]">
+              <div className="flex items-center font-mono text-[6.2pt]">
                 <span
-                  className="rounded px-1 py-0.5 font-semibold"
+                  className="rounded px-1.5 py-0.5 font-semibold tracking-wide"
                   style={{
                     backgroundColor: isDark
                       ? 'rgba(225, 29, 72, 0.2)'
@@ -321,14 +320,7 @@ export function CardPrintPage() {
                     color: isDark ? '#fb7185' : '#be123c',
                   }}
                 >
-                  RETENIDO
-                </span>
-                <span
-                  className={`max-w-[33mm] truncate ${
-                    isDark ? 'text-zinc-500' : 'text-zinc-500'
-                  }`}
-                >
-                  {displayUrl}
+                  REGALO RETENIDO
                 </span>
               </div>
             </div>
