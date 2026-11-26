@@ -16,7 +16,8 @@ export function HomePage() {
   const name = getDisplayName()
 
   const audioSrc = `${import.meta.env.BASE_URL}musica.mp3`
-  const { isPlaying, isMuted, startAudio, toggleMute } = useLoudLoopAudio(audioSrc)
+  const { audioRef, isPlaying, isMuted, startAudio, toggleMute } =
+    useLoudLoopAudio()
 
   useEffect(() => {
     document.title = `${name.toUpperCase()} // ${GIFT_CONFIG.editionLabel}`
@@ -60,8 +61,16 @@ export function HomePage() {
 
   return (
     <div className="bg-pcb-grid min-h-dvh">
+      <audio
+        ref={audioRef}
+        src={audioSrc}
+        loop
+        playsInline
+        preload="auto"
+      />
+
       {/* Floating discreet volume toggle once audio starts playing */}
-      {isPlaying && (
+      {(isPlaying || isMuted) && (
         <button
           type="button"
           onClick={toggleMute}
