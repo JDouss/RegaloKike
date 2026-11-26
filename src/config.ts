@@ -46,14 +46,14 @@ export const GIFT_CONFIG = {
 
   claimMessages: [
     {
-      id: 'sobrevivi',
-      label: 'Clásico post-cena',
-      text: 'Sobreviví a la noche, pásame la Raspberry 🍓⚡',
-    },
-    {
       id: 'ram',
       label: 'Modo resaca',
       text: 'He despertado con 512 MB de RAM en el cerebro. Procede a la entrega de la Raspberry Pi.',
+    },
+    {
+      id: 'sobrevivi',
+      label: 'Clásico post-cena',
+      text: 'Sobreviví a la noche, pásame la Raspberry 🍓⚡',
     },
     {
       id: 'cafe',
