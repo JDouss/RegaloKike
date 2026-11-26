@@ -86,7 +86,7 @@ export function HardwareReveal() {
             <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#22c55e]" />
             <div className="space-y-1">
               <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#22c55e]">
-                // Nota de rendimiento &amp; supervivencia
+                // Nota de RRHH
               </p>
               <p className="text-xs leading-relaxed text-zinc-300">
                 {GIFT_CONFIG.humorousNote}

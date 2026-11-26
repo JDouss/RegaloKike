@@ -1,4 +1,4 @@
-# Regalo Kike v31.0 — Raspberry Pi Zero 2 W
+# Regalo Kike v32.0 — Raspberry Pi Zero 2 W
 
 Web interactiva mobile-first en **React + TypeScript + Tailwind CSS** para revelar el regalo de cumpleaños mediante una tarjeta con código QR.
 

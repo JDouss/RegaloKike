@@ -106,7 +106,7 @@ export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
         {/* Boot Console Body */}
         <div className="space-y-3 p-4 font-mono text-[13px] leading-relaxed sm:p-5 sm:text-sm">
           <div className="text-[11px] text-zinc-500">
-            Linux pi-zero2w 6.6-arm64 #31-PREEMPT · tty1
+            Linux pi-zero2w 6.6-arm64 #{GIFT_CONFIG.age}-PREEMPT · tty1
           </div>
 
           {step >= 1 && (

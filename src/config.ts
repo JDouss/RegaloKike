@@ -1,19 +1,19 @@
 export const GIFT_CONFIG = {
   /** Nombre del cumpleañero (también admite ?nombre=Otro en la URL) */
   friendName: 'Kike',
-  age: 31,
+  age: 32,
 
   /**
    * Opcional: pon aquí tu teléfono con prefijo internacional sin "+" ni espacios
    * Ejemplo: '34600111222'
    * Si se deja vacío (''), WhatsApp abrirá la app con el mensaje listo para elegir tu chat.
    */
-  whatsappPhone: '619760826',
+  whatsappPhone: '34619760826',
 
   modules: ['PÁDEL', 'CICLISMO', 'ESCALADA', 'ADICCIÓN A LA IA'],
 
   humorousNote:
-    'Pesa menos que una barrita energética, consume menos que el LED de la tele y cabe en el bolsillo del maillot. Eso sí: tiene 512 MB de RAM, así que no le pidas correr un LLM en local — para eso están las APIs (y tu domingo con resaca).',
+    'Podría considerarse que este es tu primer empleado. Enhorabuena.',
 
   hardwareSpecs: [
     {
