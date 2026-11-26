@@ -26,7 +26,7 @@ export function CardPrintPage() {
   const [printMode, setPrintMode] = useState<'a4' | 'direct'>('a4')
 
   useEffect(() => {
-    document.title = `Tarjeta QR 85×55mm — ${recipientName} v${GIFT_CONFIG.age}.0`
+    document.title = `Tarjeta QR 85×55mm — ${recipientName} (${GIFT_CONFIG.editionLabel})`
   }, [recipientName])
 
   const cleanUrl = targetUrl.trim() || defaultOrigin
@@ -287,7 +287,7 @@ export function CardPrintPage() {
                   style={{ backgroundColor: '#22c55e' }}
                 />
                 <span className={isDark ? 'text-zinc-400' : 'text-zinc-500'}>
-                  {(recipientName || 'KIKE').toUpperCase()} v{GIFT_CONFIG.age}.0
+                  {(recipientName || 'KIKE').toUpperCase()} // {GIFT_CONFIG.editionLabel}
                 </span>
               </div>
 

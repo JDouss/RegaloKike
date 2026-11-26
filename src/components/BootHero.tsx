@@ -6,6 +6,7 @@ interface BootHeroProps {
   name: string
   unlocked: boolean
   onUnlock: () => void
+  onInteract?: () => void
 }
 
 interface Spark {
@@ -27,7 +28,7 @@ const SPARKS: Spark[] = [
   { id: 9, tx: '28px', ty: '42px', color: '#22c55e' },
 ]
 
-export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
+export function BootHero({ name, unlocked, onUnlock, onInteract }: BootHeroProps) {
   const [step, setStep] = useState(0)
   const [bursting, setBursting] = useState(false)
 
@@ -45,10 +46,12 @@ export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
   const bootDone = step >= 5
 
   const handleSkip = () => {
+    onInteract?.()
     setStep(5)
   }
 
   const handleUnlockClick = () => {
+    onInteract?.()
     if (!unlocked) {
       setBursting(true)
       window.setTimeout(() => setBursting(false), 800)
@@ -68,10 +71,10 @@ export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
       <div className="mb-4 flex items-center justify-between px-1 font-mono text-[11px] text-zinc-500">
         <span className="inline-flex items-center gap-1.5">
           <span className="h-2 w-2 rounded-full bg-[#22c55e] shadow-[0_0_8px_#22c55e]" />
-          <span>SYS://BIRTHDAY-OS</span>
+          <span>SYS://AMIGO-INVISIBLE</span>
         </span>
         <span className="rounded border border-zinc-800 bg-zinc-900/70 px-2 py-0.5 text-zinc-400">
-          BUILD v{GIFT_CONFIG.age}.0
+          {GIFT_CONFIG.editionBadge}
         </span>
       </div>
 
@@ -106,7 +109,7 @@ export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
         {/* Boot Console Body */}
         <div className="space-y-3 p-4 font-mono text-[13px] leading-relaxed sm:p-5 sm:text-sm">
           <div className="text-[11px] text-zinc-500">
-            Linux pi-zero2w 6.6-arm64 #{GIFT_CONFIG.age}-PREEMPT · tty1
+            Linux pi-zero2w 6.6-arm64 #XMAS-PREEMPT · tty1
           </div>
 
           {step >= 1 && (
@@ -115,7 +118,7 @@ export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
               <p className="flex-1">
                 Cargando perfil:{' '}
                 <span className="font-semibold text-white">
-                  {name} v{GIFT_CONFIG.age}.0
+                  {name} ({GIFT_CONFIG.editionLabel})
                 </span>
                 ...{' '}
                 <span className="ml-1 inline-block rounded bg-[#22c55e]/15 px-1.5 py-0.5 text-[11px] font-semibold text-[#22c55e]">
@@ -174,7 +177,7 @@ export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
             <div className="animate-reveal pt-2">
               <div className="mb-4 flex items-center gap-2 border-t border-dashed border-zinc-800 pt-3 text-xs text-zinc-400">
                 <span className="text-[#22c55e]">$</span>
-                <span>./unlock_birthday_gift.sh --user={username}</span>
+                <span>./unlock_amigo_invisible.sh --user={username}</span>
                 <span className="animate-cursor inline-block h-3.5 w-1.5 bg-[#22c55e]" />
               </div>
 
@@ -229,7 +232,7 @@ export function BootHero({ name, unlocked, onUnlock }: BootHeroProps) {
 
       {!unlocked && (
         <p className="mt-4 text-center font-mono text-[11px] text-zinc-600">
-          Felices {GIFT_CONFIG.age}, {name}. Pulsa arriba cuando tengas una mano libre.
+          ¡Feliz Navidad, {name}! Pulsa arriba cuando tengas una mano libre.
         </p>
       )}
     </section>

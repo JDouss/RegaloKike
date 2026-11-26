@@ -1,6 +1,6 @@
-# Regalo Kike v32.0 — Raspberry Pi Zero 2 W
+# Regalo Kike — Amigo Invisible (Raspberry Pi Zero 2 W)
 
-Web interactiva mobile-first en **React + TypeScript + Tailwind CSS** para revelar el regalo de cumpleaños mediante una tarjeta con código QR.
+Web interactiva mobile-first en **React + TypeScript + Tailwind CSS** para revelar el regalo del amigo invisible en la cena de Navidad mediante una tarjeta con código QR.
 
 ## Rutas
 - `/` — Experiencia principal: consola de boot, revelación del hardware, 4 proyectos a medida con botón de copiar prompt y vale de entrega por WhatsApp.

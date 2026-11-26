@@ -29,7 +29,7 @@ export function DeliveryVoucher({ name }: DeliveryVoucherProps) {
             VALE DE ENTREGA FÍSICA
           </span>
           <span className="rounded bg-[#e11d48]/15 px-2 py-0.5 text-[10px] font-semibold text-[#fb7185]">
-            #PI-{GIFT_CONFIG.age}-ZERO2W
+            {GIFT_CONFIG.voucherCode}
           </span>
         </div>
 
@@ -40,7 +40,7 @@ export function DeliveryVoucher({ name }: DeliveryVoucherProps) {
               Custodia segura hasta mañana
             </h2>
             <p className="text-xs leading-relaxed text-zinc-400">
-              Hoy céntrate en celebrar los {GIFT_CONFIG.age}, {name}. Mañana
+              Hoy céntrate en disfrutar la cena de Navidad, {name}. Mañana
               cuando vuelvas a tener cobertura mental, elige excusa y reclama tu
               paquete oficial.
             </p>
@@ -92,7 +92,9 @@ export function DeliveryVoucher({ name }: DeliveryVoucherProps) {
 
           {/* Fine print */}
           <div className="flex items-center justify-between border-t border-zinc-800/80 pt-3 font-mono text-[10px] text-zinc-500">
-            <span>TITULAR: {name.toUpperCase()} v{GIFT_CONFIG.age}.0</span>
+            <span>
+              TITULAR: {name.toUpperCase()} // {GIFT_CONFIG.editionLabel}
+            </span>
             <span>CADUCA: NUNCA</span>
           </div>
         </div>
@@ -100,7 +102,7 @@ export function DeliveryVoucher({ name }: DeliveryVoucherProps) {
 
       {/* Subtle footer bar with discreet link to /tarjeta for printing */}
       <div className="flex items-center justify-between px-1 font-mono text-[11px] text-zinc-600">
-        <span>echo &quot;¡Feliz cumple, {name}!&quot;</span>
+        <span>echo &quot;¡Feliz Navidad, {name}!&quot;</span>
         <Link
           to="/tarjeta"
           className="inline-flex items-center gap-1.5 text-zinc-500 transition hover:text-zinc-300"

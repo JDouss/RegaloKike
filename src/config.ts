@@ -1,7 +1,9 @@
 export const GIFT_CONFIG = {
-  /** Nombre del cumpleañero (también admite ?nombre=Otro en la URL) */
+  /** Nombre del destinatario (también admite ?nombre=Otro en la URL) */
   friendName: 'Kike',
-  age: 32,
+  editionLabel: 'AMIGO INVISIBLE',
+  editionBadge: 'XMAS EDITION',
+  voucherCode: '#PI-XMAS-ZERO2W',
 
   /**
    * Opcional: pon aquí tu teléfono con prefijo internacional sin "+" ni espacios
@@ -10,7 +12,7 @@ export const GIFT_CONFIG = {
    */
   whatsappPhone: '34619760826',
 
-  modules: ['PÁDEL', 'CICLISMO', 'ESCALADA', 'ADICCIÓN A LA IA'],
+  modules: ['PÁDEL', 'CICLISMO', 'DOMÓTICA', 'ADICCIÓN A LA IA'],
 
   humorousNote:
     'Podría considerarse que este es tu primer empleado. Enhorabuena.',
@@ -45,7 +47,7 @@ export const GIFT_CONFIG = {
   claimMessages: [
     {
       id: 'sobrevivi',
-      label: 'Clásico post-fiesta',
+      label: 'Clásico post-cena',
       text: 'Sobreviví a la noche, pásame la Raspberry 🍓⚡',
     },
     {
